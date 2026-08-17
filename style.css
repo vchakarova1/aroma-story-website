@@ -231,6 +231,28 @@ h3 {
   margin-top: 1.2rem;
 }
 
+.services-video {
+  width: 100%;
+  max-width: 900px;
+  margin: 2rem auto 3rem;
+  text-align: center;
+}
+
+.services-video video {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  display: block;
+}
+
+.services-video p {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: var(--ink-500);
+  font-style: italic;
+}
+
 .journal-articles {
   display: grid;
   gap: 2rem;
