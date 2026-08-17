@@ -221,6 +221,16 @@ h3 {
   background: linear-gradient(135deg, var(--cream-100), var(--mauve-200));
 }
 
+.club-photo {
+  min-height: 240px;
+  margin-bottom: 1rem;
+}
+
+.story-inline-image {
+  min-height: 220px;
+  margin-top: 1.2rem;
+}
+
 .section-heading {
   margin-bottom: 1.75rem;
 }
